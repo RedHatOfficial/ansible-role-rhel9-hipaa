@@ -2,6 +2,7 @@
 # defaults file for rhel9_hipaa
 var_system_crypto_policy: FIPS
 var_authselect_profile: sssd
+var_logind_session_timeout: '300'
 rsyslog_remote_loghost_address: logcollector
 var_selinux_policy_name: targeted
 var_selinux_state: enforcing
@@ -26,7 +27,6 @@ DISA_STIG_RHEL_09_213115: true
 DISA_STIG_RHEL_09_214010: true
 DISA_STIG_RHEL_09_214015: true
 DISA_STIG_RHEL_09_214020: true
-DISA_STIG_RHEL_09_214025: true
 DISA_STIG_RHEL_09_215040: true
 DISA_STIG_RHEL_09_215101: true
 DISA_STIG_RHEL_09_215105: true
@@ -41,6 +41,7 @@ DISA_STIG_RHEL_09_255140: true
 DISA_STIG_RHEL_09_255160: true
 DISA_STIG_RHEL_09_271090: true
 DISA_STIG_RHEL_09_291010: true
+DISA_STIG_RHEL_09_412080: true
 DISA_STIG_RHEL_09_431010: true
 DISA_STIG_RHEL_09_431015: true
 DISA_STIG_RHEL_09_611025: true
@@ -177,6 +178,7 @@ grub2_disable_interactive_boot: true
 grub2_enable_selinux: true
 high_complexity: true
 high_severity: true
+logind_session_timeout: true
 low_complexity: true
 low_disruption: true
 low_severity: true
